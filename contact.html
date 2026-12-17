@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Twin Cities Animal Rescue | Contact</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <img src="Animal Shelter_c_rescue-logo_c.png" alt="Twin Cities Animal Rescue logo" width="180">
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Get Involved and Contact Us</h1>
+    <p>Ready to foster, volunteer, or ask about adopting a pet? Complete the inquiry form below and a rescue coordinator will respond within two business days.</p>
+
+    <div id="savedBanner" class="feedback-banner info-banner" aria-live="polite" hidden></div>
+
+    <section>
+      <h2>Volunteer, Foster, or Adoption Interest Form</h2>
+      <div id="formFeedback" class="feedback-banner" role="alert" hidden></div>
+
+      <form id="rescueForm" action="#" method="post" novalidate>
+        <fieldset>
+          <legend>Contact Information</legend>
+          <p>
+            <label for="fullName">Full Name:</label><br>
+            <input type="text" id="fullName" name="fullName" minlength="2" required>
+            <span id="fullNameError" class="error-text" aria-live="polite"></span>
+          </p>
+          <p>
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" required>
+            <span id="emailError" class="error-text" aria-live="polite"></span>
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>How You Would Like to Help</legend>
+          <p>
+            <label for="interestType">Interest Type:</label><br>
+            <select id="interestType" name="interestType" required>
+              <option value="">-- Please choose an option --</option>
+              <option value="volunteer">Volunteer Opportunities</option>
+              <option value="foster">Foster Program</option>
+              <option value="adoption">Adoption Information</option>
+              <option value="partner">Community Partnership or Donation</option>
+            </select>
+            <span id="interestTypeError" class="error-text" aria-live="polite"></span>
+          </p>
+          <p id="interestTip" class="interest-tip" aria-live="polite" hidden></p>
+          <p>
+            <label for="availability">Availability:</label><br>
+            <input type="text" id="availability" name="availability" placeholder="e.g., Weekends, weekday evenings, or flexible" required>
+            <span id="availabilityError" class="error-text" aria-live="polite"></span>
+          </p>
+          <p>
+            <label for="experience">Experience with Pets:</label><br>
+            <select id="experience" name="experience" required>
+              <option value="">-- Select your experience level --</option>
+              <option value="first-time">First-time pet caregiver</option>
+              <option value="current-owner">Current or past dog or cat owner</option>
+              <option value="foster-vet">Experienced with fostering, training, or veterinary care</option>
+            </select>
+            <span id="experienceError" class="error-text" aria-live="polite"></span>
+          </p>
+          <p>
+            <label for="message">Short Message:</label><br>
+            <textarea id="message" name="message" rows="5" cols="40" minlength="10" required></textarea>
+            <span id="messageError" class="error-text" aria-live="polite"></span>
+          </p>
+        </fieldset>
+        <p>
+          <button type="submit">Submit Interest Inquiry</button>
+        </p>
+      </form>
+    </section>
+
+    <section>
+      <h2>Service Area</h2>
+      <p>We proudly serve pets, foster families, and adopters across the Seven-County Twin Cities Metro Area in Minnesota, including:</p>
+      <ul>
+        <li>Minneapolis and St. Paul</li>
+        <li>Bloomington, Edina, and Richfield</li>
+        <li>Roseville, Maplewood, and Shoreview</li>
+        <li>Plymouth, Minnetonka, and St. Louis Park</li>
+        <li>Eagan, Burnsville, and Woodbury</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Office Hours</h2>
+      <p><strong>Community Resource Hub:</strong> 1420 University Ave W, Suite 204, St. Paul, MN 55104</p>
+      <ul>
+        <li><strong>Monday – Friday:</strong> 10:00 AM – 6:00 PM</li>
+        <li><strong>Saturday:</strong> 9:00 AM – 4:00 PM (Community Adoption Events)</li>
+        <li><strong>Sunday:</strong> 11:00 AM – 3:00 PM (By Appointment)</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Twin Cities Animal Rescue | Serving Minneapolis, St. Paul, and Surrounding Communities</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

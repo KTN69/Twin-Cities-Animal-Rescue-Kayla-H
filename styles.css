@@ -1,0 +1,365 @@
+/* =========================================================
+TWIN CITIES ANIMAL RESCUE - STYLESHEET
+========================================================= */
+
+/* Limited Color Palette (4 main colors)
+Warm Ivory (#FAF7F2): Soft, welcoming page background
+Forest Green (#234E3F): Grounded, trustworthy primary color
+Terracotta (#C85A32): Warm, friendly accent for links & buttons
+Deep Slate (#222629): High-contrast readable body text
+*/
+:root {
+  --primary-color: #234E3F;
+  --accent-color: #C85A32;
+  --accent-dark: #A64622;
+  --bg-light: #FAF7F2;
+  --surface-white: #FFFFFF;
+  --text-dark: #222629;
+  --border-color: #DCD6CC;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Typography (2 font families & clear hierarchy) */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-dark);
+  background-color: var(--bg-light);
+}
+
+h1, h2, h3, legend {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--primary-color);
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 1.85rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid var(--bg-light);
+}
+
+h3 {
+  font-size: 1.15rem;
+  margin-top: 1.25rem;
+  margin-bottom: 0.4rem;
+}
+
+p {
+  margin-bottom: 1rem;
+  max-width: 68ch;
+}
+
+ul, ol {
+  margin-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+  max-width: 66ch;
+}
+
+strong {
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+main a {
+  color: var(--accent-color);
+  font-weight: bold;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+main a:hover,
+main a:focus {
+  color: var(--accent-dark);
+}
+
+/* Mobile-First Layout (Flexbox & Consistent Spacing) */
+header {
+  background-color: var(--primary-color);
+  color: var(--surface-white);
+  padding: 1.25rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+header img {
+  background-color: var(--surface-white);
+  padding: 0.35rem 0.65rem;
+  border-radius: 6px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+nav a {
+  display: block;
+  width: 180px;
+  text-align: center;
+  color: var(--surface-white);
+  text-decoration: none;
+  font-weight: bold;
+  padding: 0.6rem 1rem;
+  border-radius: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+nav a:hover,
+nav a:focus {
+  background-color: var(--accent-color);
+  border-color: var(--accent-color);
+}
+
+main {
+  width: 100%;
+  max-width: 960px;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+}
+
+main > p:first-of-type {
+  text-align: center;
+  margin: 0 auto 1.5rem auto;
+}
+
+section {
+  background-color: var(--surface-white);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+}
+
+img,
+picture img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+  margin: 1rem 0;
+}
+
+figure {
+  background-color: var(--bg-light);
+  padding: 1rem;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  max-width: 550px;
+}
+
+figure img {
+  margin-top: 0;
+}
+
+figcaption {
+  font-size: 0.95rem;
+  margin-top: 0.65rem;
+}
+
+audio {
+  width: 100%;
+  max-width: 480px;
+  margin: 0.75rem 0 1rem 0;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  max-width: 600px;
+}
+
+fieldset {
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  padding: 1.25rem;
+  background-color: var(--bg-light);
+}
+
+legend {
+  font-size: 1.15rem;
+  font-weight: bold;
+  padding: 0 0.5rem;
+}
+
+label {
+  font-weight: bold;
+  display: inline-block;
+  margin-bottom: 0.3rem;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.65rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  color: var(--text-dark);
+  background-color: var(--surface-white);
+  border: 1px solid #9AA0A6;
+  border-radius: 5px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+button[type="submit"] {
+  background-color: var(--accent-color);
+  color: var(--surface-white);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 0.85rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+button[type="submit"]:hover,
+button[type="submit"]:focus {
+  background-color: var(--accent-dark);
+}
+
+footer {
+  background-color: var(--primary-color);
+  color: var(--surface-white);
+  text-align: center;
+  padding: 1.5rem 1rem;
+  margin-top: 2.5rem;
+}
+
+footer p {
+  margin: 0 auto;
+  font-size: 0.9rem;
+}
+
+/* Media Query for Larger Screens */
+@media (min-width: 768px) {
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1.25rem 2.5rem;
+  }
+
+  nav ul {
+    flex-direction: row;
+    gap: 1rem;
+  }
+
+  nav a {
+    width: auto;
+    border: none;
+  }
+
+  h1 {
+    font-size: 2.35rem;
+  }
+
+  h2 {
+    font-size: 1.6rem;
+  }
+
+  main {
+    margin: 2.5rem auto;
+    padding: 0 1.5rem;
+  }
+
+  section {
+    padding: 2rem;
+  }
+}
+/* JavaScript Interactive Feedback & Validation Styles */
+.error-text {
+  display: block;
+  color: #9E2A2B;
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-top: 0.3rem;
+}
+
+.input-error {
+  border: 2px solid #9E2A2B !important;
+  background-color: #FFF5F5 !important;
+}
+
+.interest-tip {
+  background-color: var(--surface-white);
+  border-left: 4px solid var(--primary-color);
+  padding: 0.75rem 1rem;
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
+
+.feedback-banner {
+  padding: 1rem 1.25rem;
+  border-radius: 6px;
+  margin-bottom: 1.25rem;
+  border: 1px solid var(--border-color);
+}
+
+.info-banner {
+  background-color: var(--surface-white);
+  border-left: 5px solid var(--primary-color);
+}
+
+.success-banner {
+  background-color: #EDF7F1;
+  border-left: 5px solid var(--primary-color);
+  color: var(--text-dark);
+}
+
+.error-banner {
+  background-color: #FFF5F5;
+  border-left: 5px solid #9E2A2B;
+  color: #9E2A2B;
+  font-weight: bold;
+}
+
+.secondary-btn {
+  background-color: var(--primary-color);
+  color: var(--surface-white);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9rem;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+.secondary-btn:hover,
+.secondary-btn:focus {
+  background-color: var(--accent-color);
+}
